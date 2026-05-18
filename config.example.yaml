@@ -1,0 +1,300 @@
+alerts:
+  Alimentación: 200000
+  Entretenimiento: 50000
+  Servicios: 80000
+  Tecnología: 300000
+  Transporte: 100000
+banks:
+  banco_chile:
+    amount_col: Monto
+    date_col: Fecha
+    date_format: '%d/%m/%Y'
+    desc_col: Descripción
+    name: Banco de Chile
+    type_col: Tipo Movimiento
+  banco_estado:
+    amount_col: Monto
+    credit_col: Crédito
+    date_col: Fecha Transacción
+    date_format: '%d-%m-%Y'
+    debit_col: Débito
+    desc_col: Glosa
+    name: BancoEstado
+  bci:
+    amount_col: Importe
+    date_col: Fecha
+    date_format: '%d/%m/%Y'
+    desc_col: Descripción
+    name: BCI
+  santander:
+    amount_col: Monto
+    date_col: Fecha
+    date_format: '%Y-%m-%d'
+    desc_col: Detalle
+    name: Santander
+  scotiabank:
+    credit_col: Abono
+    date_col: Fecha
+    date_format: '%d/%m/%Y'
+    debit_col: Cargo
+    desc_col: Descripción
+    name: Scotiabank
+categories:
+  Alimentación:
+    color: green
+    icon: 🍔
+    keywords:
+    - jumbo
+    - lider
+    - unimarc
+    - santa isabel
+    - tottus
+    - acuenta
+    - mayorista
+    - supermercado
+    - restaurant
+    - restoran
+    - sushi
+    - pizza
+    - burger
+    - mcdonalds
+    - subway
+    - dominos
+    - starbucks
+    - cafe
+    - panaderia
+    - almacen
+    - rappi
+    - uber eats
+    - pedidos ya
+    - supereldos
+    - super eldos
+    - mercadopago*super
+    - vivanda
+    - spid
+    - sazón
+    - la vega
+    - oderich
+    - punto pago alim
+  Educación:
+    color: cyan
+    icon: 📚
+    keywords:
+    - universidad
+    - colegio
+    - instituto
+    - preuniversitario
+    - curso
+    - udemy
+    - coursera
+    - duolingo
+    - libreria
+    - libro
+    - preuniversitario
+  Entretenimiento:
+    color: bright_magenta
+    icon: 🎮
+    keywords:
+    - cine
+    - teatro
+    - concierto
+    - steam
+    - playstation
+    - xbox
+    - nintendo
+    - juego
+    - hoyts
+    - cinemark
+    - cinepolis
+    - twitch
+    - epic games
+  Finanzas:
+    color: bright_cyan
+    icon: 🏦
+    keywords:
+    - cuota
+    - prestamo
+    - seguro
+    - ahorro
+    - inversion
+    - afp
+    - giro
+    - fintual
+    - rescate fintual
+    - traspaso internet a t. credito
+    - traspaso t. credito
+    - pago tarjeta
+    - pago credito
+    - cargo cuota
+  Hogar:
+    color: bright_yellow
+    icon: 🏠
+    keywords:
+    - homecenter
+    - easy
+    - ikea
+    - ferreterias
+    - arriendo
+    - dividendo
+    - condominio
+    - gastos comunes
+    - sodimac
+    - construmart
+  Ingresos:
+    color: bright_green
+    icon: 💰
+    keywords:
+    - sueldo
+    - salario
+    - honorario
+    - remuneracion
+    - bono
+    - transferencia recibida
+    - deposito recibido
+    - pago recibido
+    - transf. fintual
+    - abono sueldo
+  Otros:
+    color: white
+    icon: 📦
+    keywords: []
+  Ropa y Calzado:
+    color: magenta
+    icon: 👕
+    keywords:
+    - falabella
+    - ripley
+    - paris
+    - hites
+    - corona
+    - zara
+    - h&m
+    - adidas
+    - nike
+    - calzado
+    - ropa
+    - tienda
+    - basement
+    - mango
+    - bershka
+    - pull and bear
+    - forever 21
+  Salud:
+    color: red
+    icon: 🏥
+    keywords:
+    - farmacia
+    - farmacias
+    - salcobrand
+    - ahumada
+    - cruz verde
+    - clinica
+    - hospital
+    - medico
+    - doctor
+    - isapre
+    - fonasa
+    - laboratorio
+    - dental
+    - optica
+    - prosecco
+    - proseccospa
+    - mercadopago*prosec
+  Servicios:
+    color: yellow
+    icon: 💡
+    keywords:
+    - enel
+    - cge
+    - chilectra
+    - metrogas
+    - aguas andinas
+    - esval
+    - essbio
+    - vtr
+    - movistar
+    - entel
+    - claro
+    - wom
+    - gtd
+    - netflix
+    - spotify
+    - disney
+    - amazon prime
+    - youtube
+    - hbo
+    - apple
+    - directv
+    - openpass
+    - flow
+  Tecnología:
+    color: bright_blue
+    icon: 💻
+    keywords:
+    - pc factory
+    - pcfactory
+    - abcdin
+    - paris tecno
+    - la polar tecno
+    - mercadolibre
+    - mercadopago*mercado
+    - merpago*mercado
+    - amazon
+    - aliexpress
+    - linio
+    - geek
+    - microplay
+    - chile hardware
+    - coolbox
+  Transferencias:
+    color: cyan
+    icon: 🔁
+    keywords:
+    - transf a
+    - transf.
+    - transferencia a
+    - transferencia enviada
+    - cashback
+    - nota de crédito
+    - nota de credito
+    - rev. comp
+    - reversa
+  Transporte:
+    color: blue
+    icon: 🚗
+    keywords:
+    - copec
+    - shell
+    - enex
+    - bencina
+    - petroleo
+    - uber
+    - cabify
+    - didi
+    - bip
+    - metro
+    - transantiago
+    - red movilidad
+    - movilidad santiago
+    - estacionamiento
+    - peaje
+    - taxi
+    - mt aut
+    - mtr -
+    - autopista
+    - autopass
+    - via ticket
+    - buin
+    - franklin l
+currency: CLP
+email:
+  enabled: false
+  password: TU_APP_PASSWORD_GMAIL
+  recipients:
+  - tu_email@gmail.com
+  send_day: monday
+  send_hour: 8
+  sender: tu_email@gmail.com
+  smtp_host: smtp.gmail.com
+  smtp_port: 587
+locale: es_CL

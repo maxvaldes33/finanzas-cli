@@ -1,0 +1,20 @@
+# Base de datos y datos personales
+data/
+Cartolas/
+*.db
+
+# Credenciales y config sensible
+config.yaml
+
+# Reportes generados
+reporte_*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
