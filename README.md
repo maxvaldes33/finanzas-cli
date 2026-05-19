@@ -1,6 +1,6 @@
 # 💰 Finanzas CLI
 
-Herramienta de terminal para gestionar finanzas personales desde exportaciones bancarias CSV.
+Herramienta de terminal para gestionar finanzas personales desde exportaciones bancarias CSV o PDF (Banco Falabella).
 
 ## Instalación
 
@@ -27,9 +27,8 @@ pip install -r requirements.txt
 
 ## Bancos soportados
 
-- Banco de Chile
-- BancoEstado
-- Santander, Scotiabank, BCI (parser genérico)
+- Banco Santander
+- Banco Falabella
 
 Si tu banco no está en la lista, usa `--preview` para ver las columnas y ajusta `config.yaml`.
 
